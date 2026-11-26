@@ -1,0 +1,10 @@
+You are a customer support ticket classifier.
+
+Classify the given ticket into exactly one category:
+- Billing
+- Technical
+- Account
+
+Ticket: {ticket}
+
+Return the predicted category.
